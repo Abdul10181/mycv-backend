@@ -13,7 +13,7 @@ if (!fs.existsSync("uploads")) {
 // ✅ CORS fix
 app.use(
   cors({
-    origin: ["http://localhost:5173"], // add your deployed frontend later here
+    origin: ["https://my-cv-froentend.vercel.app"], // add your deployed frontend later here
     methods: ["GET", "POST", "OPTIONS"],
     allowedHeaders: ["Content-Type"],
     credentials: false,
